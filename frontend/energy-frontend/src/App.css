@@ -1,0 +1,89 @@
+body {
+  background-color: #0b0f19;
+  color: #e5e9f0;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 90%;
+  max-width: 900px;
+  background: #1a1f2b;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  margin: 40px auto;
+}
+
+h1 {
+  color: #69a6ff;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.action-btn,
+.scheduler-btn {
+  background: linear-gradient(145deg, #0078d7, #005a9e);
+  border: none;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 8px rgba(0, 120, 215, 0.3);
+}
+
+.action-btn:hover,
+.scheduler-btn:hover {
+  background: linear-gradient(145deg, #3399ff, #0078d7);
+  transform: translateY(-2px);
+}
+
+.scroll-container {
+  max-height: 300px;
+  overflow-y: auto;
+  border-radius: 12px;
+  border: 1px solid #2c3445;
+  margin-bottom: 20px;
+}
+
+.job-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.job-table th,
+.job-table td {
+  border-bottom: 1px solid #2c3445;
+  padding: 12px;
+  color: #cfd8dc;
+}
+
+.job-table input {
+  width: 80%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #3b4252;
+  background-color: #222a36;
+  color: #e5e9f0;
+}
+
+.result-box {
+  background: #151a26;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #2c3445;
+  color: #b0c7e4;
+  white-space: pre-wrap;
+}

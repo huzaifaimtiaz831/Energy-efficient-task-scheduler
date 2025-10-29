@@ -1,0 +1,15 @@
+/* index.css — simple global styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #2f3640;
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
